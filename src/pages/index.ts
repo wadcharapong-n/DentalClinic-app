@@ -1,0 +1,11 @@
+export { Login } from './Login';
+export { Register } from './Register';
+export { Dashboard } from './Dashboard';
+export { Calendar } from './Calendar';
+export { Patients } from './Patients';
+export { Dentists } from './Dentists';
+export { Appointments } from './Appointments';
+export { Payments } from './Payments';
+export { Clinics } from './Clinics';
+export { Services } from './Services';
+export { Reports } from './Reports';

@@ -1,0 +1,1 @@
+export { DentistForm } from './DentistForm';

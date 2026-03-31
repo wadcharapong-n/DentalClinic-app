@@ -1,0 +1,1 @@
+export { Dentists } from './Dentists';
